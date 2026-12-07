@@ -1,6 +1,13 @@
 # Student Grade Prediction — Will a student get an A?
 
-🥇 **1st Place** (individual) — AI Bootcamp (صناعة الذكاء), part of the Ctrl + A Bootcamps by the Computer Club × Tuwaiq Club, 2026.
+![1st Place](https://img.shields.io/badge/🥇_1st_Place-AI_Bootcamp-FFD700?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![F1](https://img.shields.io/badge/F1-0.68-22D3EE?style=for-the-badge)
+
+🥇 **1st Place**  — AI Bootcamp (صناعة الذكاء), part of the Ctrl + A Bootcamps by the Computer Club × Tuwaiq Club, 2026.
 
 A binary classification project that predicts whether a student will earn an **A** in a course from their study habits and previous GPA, so advisors could spot students who need support **before** the final exam.
 
