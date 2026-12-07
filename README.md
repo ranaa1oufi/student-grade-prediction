@@ -1,10 +1,10 @@
 # Student Grade Prediction — Will a student get an A?
 
 ![1st Place](https://img.shields.io/badge/🥇_1st_Place-AI_Bootcamp-FFD700?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-7048E8?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![F1](https://img.shields.io/badge/F1-0.68-22D3EE?style=for-the-badge)
 
 🥇 **1st Place**  — AI Bootcamp (صناعة الذكاء), part of the Ctrl + A Bootcamps by the Computer Club × Tuwaiq Club, 2026.
